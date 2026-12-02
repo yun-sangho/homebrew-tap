@@ -1,28 +1,28 @@
 class Hwt < Formula
   desc "Git worktrees as Herdr spaces, with a ledger for parallel coding agents"
   homepage "https://github.com/yun-sangho/hwt"
-  version "0.4.9"
+  version "0.4.10"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/yun-sangho/hwt/releases/download/v0.4.9/hwt-darwin-arm64"
-      sha256 "3558fbb17ad804507c131d2844f01aee2be2d945ce7faa1a3f1e778ba4c467be"
+      url "https://github.com/yun-sangho/hwt/releases/download/v0.4.10/hwt-darwin-arm64"
+      sha256 "a0d7ffbf83cb11fec286a72ebd29f6a3b6ae6991c43b45574419743de369a502"
     end
     on_intel do
-      url "https://github.com/yun-sangho/hwt/releases/download/v0.4.9/hwt-darwin-x64"
-      sha256 "5d0b24b0ecc3265497935ffd36eeb1a93912494bb0187ef787aa9579683796c6"
+      url "https://github.com/yun-sangho/hwt/releases/download/v0.4.10/hwt-darwin-x64"
+      sha256 "213c7c9cc92d0c0c4e7fa5293189cbad888525e7d9627301ec1aa9b8cc60a51f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yun-sangho/hwt/releases/download/v0.4.9/hwt-linux-arm64"
-      sha256 "49bfa26f990365422ba59349564ca07b16baa8da7613e266b639544a5beb36c5"
+      url "https://github.com/yun-sangho/hwt/releases/download/v0.4.10/hwt-linux-arm64"
+      sha256 "31ce36b10affa76f837e599334158f26fd41dcb9b4562bd993e6367cdcd89c22"
     end
     on_intel do
-      url "https://github.com/yun-sangho/hwt/releases/download/v0.4.9/hwt-linux-x64"
-      sha256 "8a6201bc6b51a3611fd89462bdbab4932a73831aedd22b55a03db6a68128d694"
+      url "https://github.com/yun-sangho/hwt/releases/download/v0.4.10/hwt-linux-x64"
+      sha256 "ae55c134520b9e7fe051a7f500459752026d38998795ea6b4cf3a1cceb02845e"
     end
   end
 
